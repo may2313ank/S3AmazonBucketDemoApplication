@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: S3AmazonDemoApplication
+    
+cloud:
+  aws:
+    credentials:
+      access-key: YOUR_ACCESS_KEY
+      secret-key: YOUR_SECRET_KEY
+    region:
+      static: ap-south-1
+    stack:
+      auto: false
+    bucket:
+      name: mayankData
